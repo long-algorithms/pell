@@ -1,0 +1,12 @@
+{
+  "program": "continued/conway_strassen_free.cpp",
+  "git_blob_sha": "5f90ce2cbb3ce5338946f6a1bc338c35a1aaa9fa",
+  "range": [
+    2,
+    1500
+  ],
+  "nonsquare_inputs": 1462,
+  "oracle": "first norm-one ordinary continued-fraction convergent",
+  "failures": [],
+  "elapsed_seconds_including_process_startup": 2.496814944000022
+}

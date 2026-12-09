@@ -90,3 +90,5 @@ Reported computation time **excludes** output formatting and decimal printing; `
 4. **K. Matthews, J. Robertson, and J. White**, “Midpoint criteria for solving Pell's equation using the nearest square continued fraction,” *Mathematics of Computation* **79** (2010), 485–499. Midpoint techniques and comparisons with regular and nearest-integer continued fractions. [DOI](https://doi.org/10.1090/S0025-5718-09-02286-8).
 
 This software is released under the MIT License.
+
+[October 2026 research sources and verification code](research/2026-10/README.md).
